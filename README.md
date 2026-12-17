@@ -166,7 +166,7 @@ Random Forest selected as best model — R2 = 0.991.
 git init
 git add .
 git commit -m "Initial commit - KarachiWatts AI Load Shedding Assistant"
-git remote add origin https://github.com/YOUR_USERNAME/KarachiWatts.git
+git remote add origin https://github.com/maryamsohail32/KarachiWatts.git
 git branch -M main
 git push -u origin main
 ```
